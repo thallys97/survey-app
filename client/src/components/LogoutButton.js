@@ -1,10 +1,8 @@
 import React, { useContext } from 'react';
 import { AuthContext } from '../contexts/AuthContext';
-import { useNavigate } from 'react-router-dom';
 
 const LogoutButton = () => {
   const { logout } = useContext(AuthContext);
-  const navigate = useNavigate();
 
   const handleLogout = async () => {
     await logout();  // Logout através do AuthContext

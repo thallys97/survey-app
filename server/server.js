@@ -57,3 +57,6 @@ const PORT = process.env.PORT || 5000;
 connectDB().then(() => {
   app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
 });
+
+// Exporta o app para a Vercel (serverless)
+module.exports = app;

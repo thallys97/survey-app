@@ -40,7 +40,7 @@ const SurveyResponder = () => {
     };
 
     fetchSurveys();
-  }, []);
+  }, [user.id]);
 
   const selectSurvey = async (surveyId) => {
     try {
